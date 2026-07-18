@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../image/0.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/main.css">
+    <title>AREVO</title>
+</head>
+<body>
+
+    <div class="header-container">
+        <div class="announcement-bar">
+            <span class="special-announ">WELCOME TO AREVO:</span> WHERE LUXURY MEETS THE BEST VALUE
+        </div>
+        <nav class="navbar">
+            <div class="navbar-menu">
+                <a href="main.html" class="navbar-link navbar__link--active">NEW IN</a>
+                <a href="shop.html" class="navbar-link">COLLECTIONS</a>
+                <a href="about.html" class="navbar-link">ABOUT US</a>
+            </div>
+            <a href="main.html" class="navbar-logo-wrapper">
+                <img src="../image/2.png" alt="AREVO Logo" class="navbar-logo">
+            </a>
+            <div class="navbar-tools">
+                <a href="#" class="navbar__icon" aria-label="search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </a>
+                <a href="account.html" class="navbar__icon" aria-label="Account">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+                <a href="cart.html" class="navbar__icon navbar__icon--cart" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="navbar__cart-badge">0</span>
+                </a>
+            </div>
+        </nav>
+    </div>
+
+    <section class="hero">
+        <div class="hero__content">
+            <h1 class="hero__title">Select Essentials</h1>
+            <p class="hero__subtitle">Where premium style meets exclusive value.</p>
+            <a href="shop.html" class="hero__btn">Shop Collection</a>
+        </div>
+    </section>
+
+    <section class="collections-section">
+        <div class="section-title-wrapper">
+            <span class="section-subtitle">Curated Categories</span>
+            <h2 class="section-title">Explore The Collections</h2>
+        </div>
+        <div class="collections-grid">
+            <a href="shop.html" class="collection-card">
+                <div class="collection-card__bg collection-card__bg--tech"></div>
+                <div class="collection-card__content">
+                    <h3>Tech Gear</h3>
+                    <span class="collection-card__link">View Collection</span>
+                </div>
+            </a>
+            <a href="shop.html" class="collection-card">
+                <div class="collection-card__bg collection-card__bg--apparel"></div>
+                <div class="collection-card__content">
+                    <h3>Premium Apparel</h3>
+                    <span class="collection-card__link">View Collection</span>
+                </div>
+            </a>
+            <a href="shop.html" class="collection-card">
+                <div class="collection-card__bg collection-card__bg--accessories"></div>
+                <div class="collection-card__content">
+                    <h3>Accessories</h3>
+                    <span class="collection-card__link">View Collection</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="section-title-wrapper">
+            <span class="section-subtitle">The Best Sellers</span>
+            <h2 class="section-title">Trending Essentials</h2>
+        </div>
+        <div class="products-grid">
+
+            <div class="product-card" data-product-id="stealth-chronograph">
+                <div class="product-card__image-container">
+                    <span class="product-card__badge">Limited</span>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=500" alt="Premium Watch" class="product-card__image">
+                    <button class="product-card__btn">Quick Add</button>
+                </div>
+                <div class="product-card__meta">
+                    <h3 class="product-card__name">Stealth Chronograph</h3>
+                    <span class="product-card__price">$145.00</span>
+                </div>
+            </div>
+
+            <div class="product-card" data-product-id="acoustic-pro-headphones">
+                <div class="product-card__image-container">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=500" alt="Premium Tech" class="product-card__image">
+                    <button class="product-card__btn">Quick Add</button>
+                </div>
+                <div class="product-card__meta">
+                    <h3 class="product-card__name">Acoustic Pro Headphones</h3>
+                    <span class="product-card__price">$299.00</span>
+                </div>
+            </div>
+
+            <div class="product-card" data-product-id="matte-crimson-trainer">
+                <div class="product-card__image-container">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=500" alt="Premium Footwear" class="product-card__image">
+                    <button class="product-card__btn">Quick Add</button>
+                </div>
+                <div class="product-card__meta">
+                    <h3 class="product-card__name">Matte Crimson Trainer</h3>
+                    <span class="product-card__price">$120.00</span>
+                </div>
+            </div>
+
+            <div class="product-card" data-product-id="studio-sound-capsule">
+                <div class="product-card__image-container">
+                    <span class="product-card__badge">New</span>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=500" alt="Premium Audio" class="product-card__image">
+                    <button class="product-card__btn">Quick Add</button>
+                </div>
+                <div class="product-card__meta">
+                    <h3 class="product-card__name">Studio Sound Capsule</h3>
+                    <span class="product-card__price">$85.00</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="trust-section">
+        <div class="trust-grid">
+            <div class="trust-card">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                <h3>Free Delivery</h3>
+                <p>Complimentary shipping on all premium curated orders.</p>
+            </div>
+            <div class="trust-card">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <h3>Secure Checkout</h3>
+                <p>Fully encrypted, secure data and payment processing.</p>
+            </div>
+            <div class="trust-card">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <h3>Premium Guarantee</h3>
+                <p>Designed for longevity and backed by our item warranty.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>AREVO</h2>
+                <p>Where luxury meets the best value. Elevating your daily essentials across tech, apparel, and lifestyle accessories.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Shop</h3>
+                <a href="shop.html">New In</a>
+                <a href="shop.html">Collections</a>
+                <a href="shop.html">Best Sellers</a>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <a href="about.html">About Us</a>
+                <a href="account.html">My Account</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive exclusive offers and early access to drops.</p>
+                <form class="newsletter-form" onsubmit="return false;">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AREVO. All rights reserved.</p>
+            <p class="footer-credit">Built by <strong>Bayou Abderrahime</strong></p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script/main.js"></script>
+    <script src="../script/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../image/0.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/main.css">
+    <link rel="stylesheet" href="../style/checkout.css">
+    <title>Checkout - AREVO</title>
+</head>
+<body>
+
+    <div class="header-container">
+        <div class="announcement-bar">
+            <span class="special-announ">WELCOME TO AREVO:</span> WHERE LUXURY MEETS THE BEST VALUE
+        </div>
+        <nav class="navbar">
+            <div class="navbar-menu">
+                <a href="main.html" class="navbar-link">NEW IN</a>
+                <a href="shop.html" class="navbar-link">COLLECTIONS</a>
+                <a href="about.html" class="navbar-link">ABOUT US</a>
+            </div>
+            <a href="main.html" class="navbar-logo-wrapper">
+                <img src="../image/2.png" alt="AREVO Logo" class="navbar-logo">
+            </a>
+            <div class="navbar-tools">
+                <a href="#" class="navbar__icon" aria-label="search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </a>
+                <a href="account.html" class="navbar__icon" aria-label="Account">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+                <a href="cart.html" class="navbar__icon navbar__icon--cart" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="navbar__cart-badge">0</span>
+                </a>
+            </div>
+        </nav>
+    </div>
+
+    <main class="checkout-page">
+
+        
+        <div class="checkout-steps" id="checkout-steps">
+            <div class="step active" data-step="1">
+                <span class="step__num">1</span>
+                <span class="step__label">Shipping</span>
+            </div>
+            <div class="step__line"></div>
+            <div class="step" data-step="2">
+                <span class="step__num">2</span>
+                <span class="step__label">Payment</span>
+            </div>
+            <div class="step__line"></div>
+            <div class="step" data-step="3">
+                <span class="step__num">3</span>
+                <span class="step__label">Confirm</span>
+            </div>
+        </div>
+
+        
+        <div id="confirmation-screen" class="confirmation-screen" style="display:none;">
+            <div class="confirmation-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <h1 class="confirmation-title">Order Confirmed</h1>
+            <p class="confirmation-subtitle">Thank you for your AREVO order. A confirmation email will be sent to <strong id="conf-email"></strong>.</p>
+            <div class="confirmation-order-num">Order <span id="conf-order-num"></span></div>
+            <div class="confirmation-items" id="conf-items"></div>
+            <div class="confirmation-total">
+                <span>Total Paid</span>
+                <span id="conf-total"></span>
+            </div>
+            <div class="confirmation-actions">
+                <a href="shop.html" class="conf-btn conf-btn--primary">Continue Shopping</a>
+                <a href="account.html" class="conf-btn conf-btn--outline">View My Account</a>
+            </div>
+        </div>
+
+        
+        <div class="checkout-layout" id="checkout-layout">
+
+            
+            <div class="checkout-form-col">
+
+                
+                <div class="checkout-step-panel" id="step-1">
+                    <h2 class="checkout-panel-title">Shipping Information</h2>
+                    <form id="shipping-form" class="checkout-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="sh-fname">First Name</label>
+                                <input type="text" id="sh-fname" placeholder="John" required autocomplete="given-name">
+                            </div>
+                            <div class="form-field">
+                                <label for="sh-lname">Last Name</label>
+                                <input type="text" id="sh-lname" placeholder="Doe" required autocomplete="family-name">
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="sh-email">Email Address</label>
+                            <input type="email" id="sh-email" placeholder="you@example.com" required autocomplete="email">
+                        </div>
+                        <div class="form-field">
+                            <label for="sh-address">Street Address</label>
+                            <input type="text" id="sh-address" placeholder="123 Main Street" required autocomplete="street-address">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="sh-city">City</label>
+                                <input type="text" id="sh-city" placeholder="New York" required autocomplete="address-level2">
+                            </div>
+                            <div class="form-field">
+                                <label for="sh-zip">ZIP / Postal Code</label>
+                                <input type="text" id="sh-zip" placeholder="10001" required autocomplete="postal-code">
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="sh-country">Country</label>
+                            <select id="sh-country" required autocomplete="country">
+                                <option value="">Select country…</option>
+                                <option value="US">United States</option>
+                                <option value="GB">United Kingdom</option>
+                                <option value="CA">Canada</option>
+                                <option value="AU">Australia</option>
+                                <option value="DE">Germany</option>
+                                <option value="FR">France</option>
+                                <option value="AE">United Arab Emirates</option>
+                                <option value="SA">Saudi Arabia</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <p class="form-error" id="shipping-error"></p>
+                        <button type="submit" class="checkout-next-btn">Continue to Payment</button>
+                    </form>
+                </div>
+
+                
+                <div class="checkout-step-panel" id="step-2" style="display:none;">
+                    <h2 class="checkout-panel-title">Payment Details</h2>
+                    <div class="payment-notice">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        Secure & encrypted checkout
+                    </div>
+                    <form id="payment-form" class="checkout-form" novalidate>
+                        <div class="form-field">
+                            <label for="py-name">Cardholder Name</label>
+                            <input type="text" id="py-name" placeholder="John Doe" required autocomplete="cc-name">
+                        </div>
+                        <div class="form-field">
+                            <label for="py-card">Card Number</label>
+                            <div class="card-input-wrapper">
+                                <input type="text" id="py-card" placeholder="1234 5678 9012 3456" maxlength="19" required autocomplete="cc-number" inputmode="numeric">
+                                <div class="card-icons">
+                                    <span class="card-icon" id="card-type-icon">💳</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="py-expiry">Expiry Date</label>
+                                <input type="text" id="py-expiry" placeholder="MM / YY" maxlength="7" required autocomplete="cc-exp" inputmode="numeric">
+                            </div>
+                            <div class="form-field">
+                                <label for="py-cvv">CVV</label>
+                                <input type="text" id="py-cvv" placeholder="123" maxlength="4" required autocomplete="cc-csc" inputmode="numeric">
+                            </div>
+                        </div>
+                        <p class="form-error" id="payment-error"></p>
+                        <div class="payment-btn-row">
+                            <button type="button" class="checkout-back-btn" id="back-to-shipping">← Back</button>
+                            <button type="submit" class="checkout-next-btn">Review Order</button>
+                        </div>
+                    </form>
+                </div>
+
+                
+                <div class="checkout-step-panel" id="step-3" style="display:none;">
+                    <h2 class="checkout-panel-title">Review Your Order</h2>
+                    <div class="review-section">
+                        <div class="review-block">
+                            <div class="review-block-header">
+                                <span class="review-block-title">Shipping To</span>
+                                <button class="review-edit-btn" id="edit-shipping">Edit</button>
+                            </div>
+                            <p id="review-shipping-info" class="review-info"></p>
+                        </div>
+                        <div class="review-block">
+                            <div class="review-block-header">
+                                <span class="review-block-title">Payment</span>
+                                <button class="review-edit-btn" id="edit-payment">Edit</button>
+                            </div>
+                            <p id="review-payment-info" class="review-info"></p>
+                        </div>
+                    </div>
+                    <button class="checkout-place-btn" id="place-order-btn">
+                        <span id="place-order-text">Place Order</span>
+                        <svg id="place-order-spinner" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;animation:spin 0.8s linear infinite;"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+                    </button>
+                    <p class="checkout-terms">By placing your order you agree to AREVO's <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+                </div>
+
+            </div>
+
+            
+            <div class="checkout-summary-col">
+                <div class="checkout-summary">
+                    <h3 class="checkout-summary-title">Order Summary</h3>
+                    <div class="checkout-summary-items" id="summary-items"></div>
+                    <div class="checkout-summary-divider"></div>
+                    <div class="checkout-summary-row">
+                        <span>Subtotal</span>
+                        <span id="summary-subtotal">$0.00</span>
+                    </div>
+                    <div class="checkout-summary-row">
+                        <span>Shipping</span>
+                        <span class="summary-free">Complimentary</span>
+                    </div>
+                    <div class="checkout-summary-total">
+                        <span>Total</span>
+                        <span id="summary-total">$0.00</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="../script/checkout.js"></script>
+    <script src="../script/search.js"></script>
+</body>
+</html>
